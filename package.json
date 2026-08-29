@@ -1,0 +1,8 @@
+{
+  "name": "backrooms-noclip",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "node pipeline/parse.test.js && node pipeline/level0-audit.js"
+  }
+}
